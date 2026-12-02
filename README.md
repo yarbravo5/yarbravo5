@@ -1,27 +1,34 @@
 <div align="center">
 
-# ¡Hola! Soy Yarleidy Bravo 👋
+<img src="assets/cabecera.svg" alt="Yarleidy Bravo · Desarrollo web, datos y automatización · Bogotá, Colombia" width="900" />
 
-### Desarrollo web · Datos · Automatización
-
-Me gusta entender cómo trabaja un equipo antes de escribir código. He construido aplicaciones web, implementado reglas de negocio y trabajado con datos que necesitan limpiarse, validarse y quedar listos para tomar decisiones. Disfruto tanto diseñar una interfaz clara como encontrar por qué una consulta no devuelve lo esperado.
-
-**Bogotá, Colombia** · **Ingeniería de Sistemas, en etapa de finalización académica**
+[Sobre mí](#sobre-mí) · [Proyectos](#proyectos-destacados) · [Tecnologías](#tecnologías-y-herramientas) · [Experiencia](#experiencia) · [Formación](#formación)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yarleidy%20Bravo-7443C4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yarleidy-bravo-29712829a)
 
 </div>
 
----
+## Sobre mí
 
-## ✦ Proyectos destacados
+Soy Yarleidy y me gusta entender cómo trabaja un equipo antes de escribir código. En Colsanitas construí una aplicación para seguir proyectos y trabajé con datos que había que limpiar, validar y dejar listos para tomar decisiones. En GSE pasé del diseño a la implementación: adapté interfaces, corregí errores y trabajé en proyectos web y móviles.
 
-| Proyecto | Qué hace | Enlaces |
-| --- | --- | --- |
-| **GPS Control** | Monitoreo de flota con mapa, historial de recorridos y permisos por rol. React, TypeScript, FastAPI, PostgreSQL y Wialon. | [Código](https://github.com/yarbravo5/gps-control) · [Demo](https://gps-control-mu.vercel.app) |
-| **Avances con memoria** | Sitio editorial sobre los aportes de las mujeres a la ciencia, música y literatura. Incluye línea de tiempo, filtros y fuentes verificables. HTML, CSS y JavaScript. | [Código](https://github.com/yarbravo5/avances-con-memoria) · [Demo](https://yarbravo5.github.io/avances-con-memoria/) |
+Estoy finalizando Ingeniería de Sistemas en Bogotá y busco seguir creciendo en desarrollo web, datos y automatización. Disfruto tanto diseñar una interfaz fácil de usar como descubrir por qué una consulta no devuelve lo que esperaba.
 
-## 🛠️ Tecnologías y herramientas
+## Proyectos destacados
+
+### 01 / GPS Control
+
+Monitoreo de flota con mapa, historial de recorridos y permisos por rol. Desarrollado con React, TypeScript, FastAPI y PostgreSQL, con integración de Wialon.
+
+[Ver código](https://github.com/yarbravo5/gps-control) · [Abrir demo](https://gps-control-mu.vercel.app)
+
+### 02 / Avances con memoria
+
+Sitio editorial sobre aportes de mujeres a la ciencia, la música y la literatura. Construí una línea de tiempo, filtros y enlaces a fuentes verificables con HTML, CSS y JavaScript.
+
+[Ver código](https://github.com/yarbravo5/avances-con-memoria) · [Abrir demo](https://yarbravo5.github.io/avances-con-memoria/)
+
+## Tecnologías y herramientas
 
 <div align="center">
 
@@ -49,7 +56,7 @@ Me gusta entender cómo trabaja un equipo antes de escribir código. He construi
 
 También he trabajado con **SQL, modelamiento y calidad de datos**, Google Cloud Storage, Google Workspace, Microsoft Office, OpenCode, Cisco Packet Tracer y Omarchy.
 
-## 💼 Experiencia
+## Experiencia
 
 ### Clínica Colsanitas · Gerencia de Gestión de la Información
 
@@ -70,7 +77,7 @@ También he trabajado con **SQL, modelamiento y calidad de datos**, Google Cloud
 - **Herramientas de IA.** Usé OpenCode y Claude como apoyo para explorar alternativas, resolver errores y revisar código; adapté las propuestas a los requerimientos antes de integrarlas.
 - **Control de versiones y entornos.** Trabajé con Git y Azure DevOps para clonar repositorios, crear ramas e integrar cambios. Instalé y configuré entornos Linux, incluido Omarchy, desde la terminal.
 
-## 🎓 Formación
+## Formación
 
 - **Ingeniería de Sistemas**, Institución Universitaria de Colombia · 2023–actualidad, etapa de finalización académica.
 - **Bachillerato con énfasis comercial**, Liceo Latinoamericano del Sur · 2022.
