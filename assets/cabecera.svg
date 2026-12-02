@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 235" role="img" aria-labelledby="title desc">
+  <title id="title">Yarleidy Bravo</title>
+  <desc id="desc">Desarrollo web, datos y automatización. Cartel púrpura con un subrayado animado.</desc>
+  <style>
+    .trazo { animation: marcar 3.6s ease-out 1 both; }
+    @keyframes marcar { from { stroke-dashoffset: 530; opacity: 0; } 20% { opacity: 1; } to { stroke-dashoffset: 0; opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .trazo { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="fondo" x2="100%" y2="85%"><stop stop-color="#170f29"/><stop offset=".58" stop-color="#2d1341"/><stop offset="1" stop-color="#5d2450"/></linearGradient>
+    <pattern id="grano" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#f4b7ce" opacity=".19"/></pattern>
+  </defs>
+  <rect width="900" height="235" fill="url(#fondo)" rx="14"/>
+  <rect width="900" height="235" fill="url(#grano)" rx="14"/>
+  <rect x="17" y="17" width="866" height="201" fill="none" stroke="#cd83b4" stroke-opacity=".44" rx="5"/>
+  <path d="m795 35-125 165m163-165L708 200m163-165L746 200" fill="none" stroke="#fcadcf" stroke-width="20" stroke-opacity=".13"/>
+  <path d="m794 66 7 18 18 7-18 7-7 18-7-18-18-7 18-7z" fill="#d9afef"/>
+  <text x="48" y="63" fill="#f6a7ce" font-family="ui-monospace,Consolas,monospace" font-size="18" letter-spacing="4">BOGOTÁ, COLOMBIA</text>
+  <text x="45" y="139" fill="#fff4eb" font-family="Georgia,serif" font-weight="bold" font-style="italic" font-size="81" letter-spacing="-2">Yarleidy Bravo</text>
+  <path class="trazo" d="M48 155h530" fill="none" stroke="#ff8dbb" stroke-width="3" stroke-dasharray="530"/>
+  <text x="48" y="193" fill="#f7e4f8" font-family="ui-monospace,Consolas,monospace" font-size="23">DESARROLLO WEB / DATOS / AUTOMATIZACIÓN</text>
+</svg>
