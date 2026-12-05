@@ -2,35 +2,39 @@
 
 <img src="assets/cabecera.svg" alt="Yarleidy Bravo · Desarrollo web, datos y automatización · Bogotá, Colombia" width="900" />
 
-[Sobre mí](#sobre-mí) · [Proyectos](#proyectos-destacados) · [Tecnologías](#tecnologías-y-herramientas) · [Experiencia](#experiencia) · [Formación](#formación)
+**[Abrir mi portafolio ↗](https://portafolio-yarleidy-bravo.pages.dev/)** · [LinkedIn ↗](https://www.linkedin.com/in/yarleidy-bravo-29712829a)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yarleidy%20Bravo-7443C4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yarleidy-bravo-29712829a)
+<sub>[Sobre mí](#sobre-mí) · [Proyectos](#proyectos-destacados) · [Tecnologías](#tecnologías-y-herramientas) · [Experiencia](#experiencia) · [Formación](#formación)</sub>
 
 </div>
 
 ## Sobre mí
 
-Soy Yarleidy y me gusta entender cómo trabaja un equipo antes de escribir código. En Colsanitas construí una aplicación para seguir proyectos y trabajé con datos que había que limpiar, validar y dejar listos para tomar decisiones. En GSE pasé del diseño a la implementación: adapté interfaces, corregí errores y trabajé en proyectos web y móviles.
+Soy Yarleidy y estoy terminando Ingeniería de Sistemas en Bogotá. Antes de escribir código me gusta entender cómo trabaja el equipo que lo va a usar. En Colsanitas hice una aplicación para dar seguimiento a proyectos y me encargué de limpiar y validar datos para que el equipo pudiera tomar decisiones. En GSE adapté interfaces y corregí errores en proyectos web y móviles.
 
-Estoy finalizando Ingeniería de Sistemas en Bogotá y busco seguir creciendo en desarrollo web, datos y automatización. Disfruto tanto diseñar una interfaz fácil de usar como descubrir por qué una consulta no devuelve lo que esperaba.
+Me gusta tanto pulir una interfaz hasta que sea fácil de usar como investigar por qué una consulta no devuelve lo que esperaba. Busco seguir trabajando en desarrollo web, datos y automatización.
 
 ## Proyectos destacados
 
-### 01 / GPS Control
+### GPS Control
+*Monitoreo de flota*
 
-Monitoreo de flota con mapa, historial de recorridos y permisos por rol. Desarrollado con React, TypeScript, FastAPI y PostgreSQL, con integración de Wialon.
+Una aplicación para ubicar vehículos en el mapa, revisar sus recorridos y gestionar qué puede ver cada usuario según su rol.
 
-[Ver código](https://github.com/yarbravo5/gps-control) · [Abrir demo](https://gps-control-mu.vercel.app)
+`React` · `TypeScript` · `FastAPI` · `PostgreSQL` · `Wialon`
 
-### 02 / Avances con memoria
+[Ver código](https://github.com/yarbravo5/gps-control) · [Abrir GPS Control ↗](https://gps-control-mu.vercel.app)
 
-Sitio editorial sobre aportes de mujeres a la ciencia, la música y la literatura. Construí una línea de tiempo, filtros y enlaces a fuentes verificables con HTML, CSS y JavaScript.
+### Avances con memoria
+*Sitio web editorial*
 
-[Ver código](https://github.com/yarbravo5/avances-con-memoria) · [Abrir demo](https://yarbravo5.github.io/avances-con-memoria/)
+Construí una línea de tiempo para explorar los aportes de mujeres a la ciencia, la música y la literatura, con filtros por disciplina y enlaces para comprobar las fuentes.
+
+`HTML` · `CSS` · `JavaScript`
+
+[Ver código](https://github.com/yarbravo5/avances-con-memoria) · [Abrir la revista ↗](https://yarbravo5.github.io/avances-con-memoria/)
 
 ## Tecnologías y herramientas
-
-<div align="center">
 
 **Desarrollo web y móvil**
 
@@ -44,7 +48,7 @@ Sitio editorial sobre aportes de mujeres a la ciencia, la música y la literatur
 
 <img src="https://skillicons.dev/icons?i=git,github,azure,linux,gcp,figma" alt="Git, GitHub, Azure, Linux, Google Cloud y Figma" />
 
-</div>
+**Datos, automatización y herramientas de trabajo**
 
 ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white)
 ![Google Apps Script](https://img.shields.io/badge/Apps%20Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white)
