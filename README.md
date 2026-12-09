@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/cabecera-vidrio.svg" alt="Yarleidy Bravo · Bogotá, Colombia · 21 años · yarleidybra@gmail.com" width="1080" />
+  <img src="assets/cabecera-panorama.svg" alt="Yarleidy Bravo · Bogotá, Colombia · 21 años · yarleidybra@gmail.com" width="1080" />
   <p><strong>Desarrollo web · Datos y BI · Automatización</strong></p>
   <sub><a href="#sobre-mí">Sobre mí</a> · <a href="#experiencia">Experiencia</a> · <a href="#tecnologías-que-uso">Tecnologías</a> · <a href="#proyectos-destacados">Proyectos</a> · <a href="#contacto">Contacto</a></sub>
 </div>
