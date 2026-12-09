@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="68" height="70" viewBox="0 0 68 70" role="img"><title>Angular</title>
-<g xmlns="http://www.w3.org/2000/svg" transform="translate(14 6) scale(.15625)">
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="74" viewBox="0 0 62 74" role="img"><title>Angular</title>
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(7 4) scale(.1875)">
           <svg width="256" height="256" viewBox="0 0 256 256" fill="none">
 <rect width="256" height="256" rx="60" fill="#242938" />
 <path d="M34.25 61.125L127.325 28L222.85 60.6125L207.412 183.7L127.325 228L48.5375 184.275L34.25 61.125Z" fill="#E23237" />
@@ -11,5 +11,5 @@
          
         
 <style>text{fill:#333246;font:600 9.5px system-ui,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6e1ee}}</style>
-<text x="34" y="60" text-anchor="middle">Angular</text>
+<text x="31" y="65" text-anchor="middle">Angular</text>
 </svg>

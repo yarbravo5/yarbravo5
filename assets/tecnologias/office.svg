@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="68" height="70" viewBox="0 0 68 70" role="img"><title>Microsoft Office</title>
-<rect x="14" y="6" width="40" height="40" rx="9" fill="#262838"/>
-<g transform="translate(22 14)" fill="none" stroke="#ff9f8b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M5 6l10-4 5 2v16l-5 2-10-4zM8 8l7-2v12l-7-2z"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="74" viewBox="0 0 62 74" role="img"><title>Microsoft Office</title>
+<rect x="7" y="4" width="48" height="48" rx="11" fill="#262838"/>
+<g transform="translate(16.6 13.6) scale(1.2)" fill="none" stroke="#ff9f8b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M5 6l10-4 5 2v16l-5 2-10-4zM8 8l7-2v12l-7-2z"/></g>
 
 <style>text{fill:#333246;font:600 9.5px system-ui,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6e1ee}}</style>
-<text x="34" y="55" text-anchor="middle">Microsoft</text><text x="34" y="66" text-anchor="middle">Office</text>
+<text x="31" y="61" text-anchor="middle">Microsoft</text><text x="31" y="71" text-anchor="middle">Office</text>
 </svg>

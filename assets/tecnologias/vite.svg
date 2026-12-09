@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="68" height="70" viewBox="0 0 68 70" role="img"><title>Vite</title>
-<g xmlns="http://www.w3.org/2000/svg" transform="translate(14 6) scale(.15625)">
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="74" viewBox="0 0 62 74" role="img"><title>Vite</title>
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(7 4) scale(.1875)">
           <svg width="256" height="256" viewBox="0 0 256 256" fill="none">
 <rect width="256" height="256" rx="60" fill="#242938" />
 <path d="M227.088 57.6016L133.256 225.389C131.318 228.854 126.341 228.874 124.375 225.427L28.6823 57.6177C26.54 53.861 29.7524 49.3105 34.0096 50.0715L127.942 66.8613C128.541 66.9684 129.155 66.9674 129.754 66.8582L221.722 50.0955C225.965 49.3222 229.192 53.8374 227.088 57.6016Z" fill="url(#paint0_linear_307_179)" />
@@ -21,5 +21,5 @@
          
         
 <style>text{fill:#333246;font:600 9.5px system-ui,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6e1ee}}</style>
-<text x="34" y="60" text-anchor="middle">Vite</text>
+<text x="31" y="65" text-anchor="middle">Vite</text>
 </svg>

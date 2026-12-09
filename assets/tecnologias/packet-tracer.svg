@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="68" height="70" viewBox="0 0 68 70" role="img"><title>Cisco Packet Tracer</title>
-<rect x="14" y="6" width="40" height="40" rx="9" fill="#262838"/>
-<g transform="translate(22 14)" fill="none" stroke="#84e0e8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M9 3h6v5H9zM2 16h7v5H2zM15 16h7v5h-7zM12 8v4m-7 4v-4h14v4"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="74" viewBox="0 0 62 74" role="img"><title>Cisco Packet Tracer</title>
+<rect x="7" y="4" width="48" height="48" rx="11" fill="#262838"/>
+<g transform="translate(16.6 13.6) scale(1.2)" fill="none" stroke="#84e0e8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M9 3h6v5H9zM2 16h7v5H2zM15 16h7v5h-7zM12 8v4m-7 4v-4h14v4"/></g>
 
 <style>text{fill:#333246;font:600 9.5px system-ui,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6e1ee}}</style>
-<text x="34" y="55" text-anchor="middle">Cisco Packet</text><text x="34" y="66" text-anchor="middle">Tracer</text>
+<text x="31" y="61" text-anchor="middle">Cisco Packet</text><text x="31" y="71" text-anchor="middle">Tracer</text>
 </svg>

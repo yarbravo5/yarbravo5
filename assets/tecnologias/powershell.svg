@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="68" height="70" viewBox="0 0 68 70" role="img"><title>PowerShell</title>
-<g xmlns="http://www.w3.org/2000/svg" transform="translate(14 6) scale(.15625)">
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="74" viewBox="0 0 62 74" role="img"><title>PowerShell</title>
+<g xmlns="http://www.w3.org/2000/svg" transform="translate(7 4) scale(.1875)">
           <svg width="256" height="256" viewBox="0 0 256 256" fill="none">
 <rect width="256" height="256" rx="60" fill="#242938" />
 <path fill-rule="evenodd" clip-rule="evenodd" d="M36.4065 203.248C35.1443 203.286 33.8902 203.033 32.7411 202.51C31.5921 201.986 30.5788 201.205 29.7794 200.227C28.9801 199.169 28.4302 197.943 28.1705 196.643C27.9108 195.342 27.9482 193.999 28.2797 192.715L58.2516 61.7869C58.9172 59.073 60.4491 56.6499 62.6152 54.8845C64.7813 53.1191 67.4636 52.1077 70.2561 52.0034H219.594C220.856 51.9671 222.11 52.2206 223.258 52.7442C224.407 53.2679 225.421 54.0478 226.221 55.0242C227.02 56.083 227.57 57.3084 227.829 58.6091C228.089 59.9098 228.052 61.2524 227.721 62.5368L197.728 193.472C197.062 196.186 195.53 198.609 193.364 200.374C191.198 202.14 188.516 203.151 185.723 203.255H36.4065V203.248Z" fill="url(#paint0_linear_258_44)" />
@@ -24,5 +24,5 @@
         
   
 <style>text{fill:#333246;font:600 9.5px system-ui,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6e1ee}}</style>
-<text x="34" y="60" text-anchor="middle">PowerShell</text>
+<text x="31" y="65" text-anchor="middle">PowerShell</text>
 </svg>
