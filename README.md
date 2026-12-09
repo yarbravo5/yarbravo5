@@ -37,83 +37,74 @@ Busco una oportunidad junior en desarrollo, datos y BI, automatización, QA func
 
 ## Tecnologías
 
-<p align="center">
-  <strong>Desarrollo web y móvil</strong><br />
-  <img src="assets/tecnologias/html.svg" width="62" height="74" alt="HTML5" />
-  <img src="assets/tecnologias/css.svg" width="62" height="74" alt="CSS3" />
-  <img src="assets/tecnologias/js.svg" width="62" height="74" alt="JavaScript" />
-  <img src="assets/tecnologias/ts.svg" width="62" height="74" alt="TypeScript" />
-  <img src="assets/tecnologias/react.svg" width="62" height="74" alt="React" />
-  <img src="assets/tecnologias/angular.svg" width="62" height="74" alt="Angular" />
-  <img src="assets/tecnologias/vite.svg" width="62" height="74" alt="Vite" />
-  <img src="assets/tecnologias/java.svg" width="62" height="74" alt="Java" />
-  <img src="assets/tecnologias/cpp.svg" width="62" height="74" alt="C++" />
-  <img src="assets/tecnologias/flutter.svg" width="62" height="74" alt="Flutter" />
+<p align="left">
+  <img src="assets/cuadricula/html.svg" width="48" height="48" alt="HTML5" title="HTML5" /> &nbsp;
+  <img src="assets/cuadricula/css.svg" width="48" height="48" alt="CSS3" title="CSS3" /> &nbsp;
+  <img src="assets/cuadricula/js.svg" width="48" height="48" alt="JavaScript" title="JavaScript" /> &nbsp;
+  <img src="assets/cuadricula/ts.svg" width="48" height="48" alt="TypeScript" title="TypeScript" /> &nbsp;
+  <img src="assets/cuadricula/react.svg" width="48" height="48" alt="React" title="React" /> &nbsp;
+  <img src="assets/cuadricula/angular.svg" width="48" height="48" alt="Angular" title="Angular" /> &nbsp;
+  <img src="assets/cuadricula/vite.svg" width="48" height="48" alt="Vite" title="Vite" /> &nbsp;
+  <img src="assets/cuadricula/java.svg" width="48" height="48" alt="Java" title="Java" /> &nbsp;
+  <img src="assets/cuadricula/cpp.svg" width="48" height="48" alt="C++" title="C++" /> &nbsp;
+  <img src="assets/cuadricula/flutter.svg" width="48" height="48" alt="Flutter" title="Flutter" /> &nbsp;
+  <img src="assets/cuadricula/python.svg" width="48" height="48" alt="Python" title="Python" /> &nbsp;
+  <img src="assets/cuadricula/fastapi.svg" width="48" height="48" alt="FastAPI" title="FastAPI" /> &nbsp;
+  <img src="assets/cuadricula/cs.svg" width="48" height="48" alt="C#" title="C#" /> &nbsp;
+  <img src="assets/cuadricula/dotnet.svg" width="48" height="48" alt="ASP.NET Core" title="ASP.NET Core" /> &nbsp;
+  <img src="assets/cuadricula/postgres.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" /> &nbsp;
+  <img src="assets/cuadricula/mysql.svg" width="48" height="48" alt="MySQL" title="MySQL" /> &nbsp;
+  <img src="assets/cuadricula/mongodb.svg" width="48" height="48" alt="MongoDB" title="MongoDB" /> &nbsp;
+  <img src="assets/cuadricula/redis.svg" width="48" height="48" alt="Redis" title="Redis" /> &nbsp;
+  <img src="assets/cuadricula/sql.svg" width="48" height="48" alt="SQL" title="SQL" /> &nbsp;
+  <img src="assets/cuadricula/modelamiento.svg" width="48" height="48" alt="Modelamiento de datos" title="Modelamiento de datos" /> &nbsp;
+  <img src="assets/cuadricula/normalizacion.svg" width="48" height="48" alt="Normalización" title="Normalización" /> &nbsp;
+  <img src="assets/cuadricula/calidad.svg" width="48" height="48" alt="Calidad de datos" title="Calidad de datos" /> &nbsp;
+  <img src="assets/cuadricula/bigquery.svg" width="48" height="48" alt="BigQuery" title="BigQuery" /> &nbsp;
+  <img src="assets/cuadricula/powerbi.svg" width="48" height="48" alt="Power BI" title="Power BI" /> &nbsp;
+  <img src="assets/cuadricula/apps-script.svg" width="48" height="48" alt="Google Apps Script" title="Google Apps Script" /> &nbsp;
+  <img src="assets/cuadricula/sheets.svg" width="48" height="48" alt="Google Sheets" title="Google Sheets" /> &nbsp;
+  <img src="assets/cuadricula/analisis.svg" width="48" height="48" alt="Análisis de datos" title="Análisis de datos" /> &nbsp;
+  <img src="assets/cuadricula/validacion.svg" width="48" height="48" alt="Validación de datos" title="Validación de datos" /> &nbsp;
+  <img src="assets/cuadricula/reportes.svg" width="48" height="48" alt="Reportes" title="Reportes" /> &nbsp;
+  <img src="assets/cuadricula/gcp.svg" width="48" height="48" alt="Google Cloud" title="Google Cloud" /> &nbsp;
+  <img src="assets/cuadricula/cloudflare.svg" width="48" height="48" alt="Cloudflare" title="Cloudflare" /> &nbsp;
+  <img src="assets/cuadricula/figma.svg" width="48" height="48" alt="Figma" title="Figma" /> &nbsp;
+  <img src="assets/cuadricula/obsidian.svg" width="48" height="48" alt="Obsidian" title="Obsidian" /> &nbsp;
+  <img src="assets/cuadricula/git.svg" width="48" height="48" alt="Git" title="Git" /> &nbsp;
+  <img src="assets/cuadricula/github.svg" width="48" height="48" alt="GitHub" title="GitHub" /> &nbsp;
+  <img src="assets/cuadricula/storage.svg" width="48" height="48" alt="Cloud Storage" title="Cloud Storage" /> &nbsp;
+  <img src="assets/cuadricula/pages.svg" width="48" height="48" alt="Cloudflare Pages" title="Cloudflare Pages" /> &nbsp;
+  <img src="assets/cuadricula/d1.svg" width="48" height="48" alt="Cloudflare D1" title="Cloudflare D1" /> &nbsp;
+  <img src="assets/cuadricula/workspace.svg" width="48" height="48" alt="Google Workspace" title="Google Workspace" /> &nbsp;
+  <img src="assets/cuadricula/office.svg" width="48" height="48" alt="Microsoft Office" title="Microsoft Office" /> &nbsp;
+  <img src="assets/cuadricula/devops.svg" width="48" height="48" alt="Azure DevOps" title="Azure DevOps" /> &nbsp;
+  <img src="assets/cuadricula/linux.svg" width="48" height="48" alt="Linux" title="Linux" /> &nbsp;
+  <img src="assets/cuadricula/bash.svg" width="48" height="48" alt="Bash" title="Bash" /> &nbsp;
+  <img src="assets/cuadricula/powershell.svg" width="48" height="48" alt="PowerShell" title="PowerShell" /> &nbsp;
+  <img src="assets/cuadricula/sistemas.svg" width="48" height="48" alt="Sistemas operativos" title="Sistemas operativos" /> &nbsp;
+  <img src="assets/cuadricula/hardware.svg" width="48" height="48" alt="Hardware" title="Hardware" /> &nbsp;
+  <img src="assets/cuadricula/cisco.svg" width="48" height="48" alt="Cisco Networking" title="Cisco Networking" /> &nbsp;
+  <img src="assets/cuadricula/packet-tracer.svg" width="48" height="48" alt="Cisco Packet Tracer" title="Cisco Packet Tracer" /> &nbsp;
+  <img src="assets/cuadricula/omarchy.svg" width="48" height="48" alt="Omarchy" title="Omarchy" /> &nbsp;
+  <img src="assets/cuadricula/opencode.svg" width="48" height="48" alt="OpenCode" title="OpenCode" /> &nbsp;
+  <img src="assets/cuadricula/claude.svg" width="48" height="48" alt="Claude AI" title="Claude AI" /> &nbsp;
+  <img src="assets/cuadricula/copilot.svg" width="48" height="48" alt="GitHub Copilot" title="GitHub Copilot" /> &nbsp;
+  <img src="assets/cuadricula/codex.svg" width="48" height="48" alt="Codex" title="Codex" /> &nbsp;
+  <img src="assets/cuadricula/chatgpt.svg" width="48" height="48" alt="ChatGPT" title="ChatGPT" />
 </p>
 
-<p align="center">
-  <strong>Backend y bases de datos</strong><br />
-  <img src="assets/tecnologias/python.svg" width="62" height="74" alt="Python" />
-  <img src="assets/tecnologias/fastapi.svg" width="62" height="74" alt="FastAPI" />
-  <img src="assets/tecnologias/cs.svg" width="62" height="74" alt="C#" />
-  <img src="assets/tecnologias/dotnet.svg" width="62" height="74" alt="ASP.NET Core" />
-  <img src="assets/tecnologias/postgres.svg" width="62" height="74" alt="PostgreSQL" />
-  <img src="assets/tecnologias/mysql.svg" width="62" height="74" alt="MySQL" />
-  <img src="assets/tecnologias/mongodb.svg" width="62" height="74" alt="MongoDB" />
-  <img src="assets/tecnologias/redis.svg" width="62" height="74" alt="Redis" />
-  <img src="assets/tecnologias/sql.svg" width="62" height="74" alt="SQL" />
-  <img src="assets/tecnologias/modelamiento.svg" width="62" height="74" alt="Modelamiento de datos" />
-  <img src="assets/tecnologias/normalizacion.svg" width="62" height="74" alt="Normalización" />
-  <img src="assets/tecnologias/calidad.svg" width="62" height="74" alt="Calidad de datos" />
-</p>
+<details>
+<summary>Ver nombres por categoría</summary>
 
-<p align="center">
-  <strong>Datos, BI y automatización</strong><br />
-  <img src="assets/tecnologias/bigquery.svg" width="62" height="74" alt="BigQuery" />
-  <img src="assets/tecnologias/powerbi.svg" width="62" height="74" alt="Power BI" />
-  <img src="assets/tecnologias/apps-script.svg" width="62" height="74" alt="Google Apps Script" />
-  <img src="assets/tecnologias/sheets.svg" width="62" height="74" alt="Google Sheets" />
-  <img src="assets/tecnologias/analisis.svg" width="62" height="74" alt="Análisis de datos" />
-  <img src="assets/tecnologias/validacion.svg" width="62" height="74" alt="Validación de datos" />
-  <img src="assets/tecnologias/reportes.svg" width="62" height="74" alt="Reportes" />
-</p>
+- **Desarrollo web y móvil:** HTML5 · CSS3 · JavaScript · TypeScript · React · Angular · Vite · Java · C++ · Flutter
+- **Backend y bases de datos:** Python · FastAPI · C# · ASP.NET Core · PostgreSQL · MySQL · MongoDB · Redis · SQL · Modelamiento de datos · Normalización · Calidad de datos
+- **Datos, BI y automatización:** BigQuery · Power BI · Google Apps Script · Google Sheets · Análisis de datos · Validación de datos · Reportes
+- **Cloud, herramientas y control de versiones:** Google Cloud · Cloudflare · Figma · Obsidian · Git · GitHub · Cloud Storage · Cloudflare Pages · Cloudflare D1 · Google Workspace · Microsoft Office · Azure DevOps
+- **Sistemas y redes:** Linux · Bash · PowerShell · Sistemas operativos · Hardware · Cisco Networking · Cisco Packet Tracer · Omarchy
+- **Asistentes de IA:** OpenCode · Claude AI · GitHub Copilot · Codex · ChatGPT
 
-<p align="center">
-  <strong>Cloud, herramientas y control de versiones</strong><br />
-  <img src="assets/tecnologias/gcp.svg" width="62" height="74" alt="Google Cloud" />
-  <img src="assets/tecnologias/cloudflare.svg" width="62" height="74" alt="Cloudflare" />
-  <img src="assets/tecnologias/figma.svg" width="62" height="74" alt="Figma" />
-  <img src="assets/tecnologias/obsidian.svg" width="62" height="74" alt="Obsidian" />
-  <img src="assets/tecnologias/git.svg" width="62" height="74" alt="Git" />
-  <img src="assets/tecnologias/github.svg" width="62" height="74" alt="GitHub" />
-  <img src="assets/tecnologias/storage.svg" width="62" height="74" alt="Cloud Storage" />
-  <img src="assets/tecnologias/pages.svg" width="62" height="74" alt="Cloudflare Pages" />
-  <img src="assets/tecnologias/d1.svg" width="62" height="74" alt="Cloudflare D1" />
-  <img src="assets/tecnologias/workspace.svg" width="62" height="74" alt="Google Workspace" />
-  <img src="assets/tecnologias/office.svg" width="62" height="74" alt="Microsoft Office" />
-  <img src="assets/tecnologias/devops.svg" width="62" height="74" alt="Azure DevOps" />
-</p>
-
-<p align="center">
-  <strong>Sistemas y redes</strong><br />
-  <img src="assets/tecnologias/linux.svg" width="62" height="74" alt="Linux" />
-  <img src="assets/tecnologias/bash.svg" width="62" height="74" alt="Bash" />
-  <img src="assets/tecnologias/powershell.svg" width="62" height="74" alt="PowerShell" />
-  <img src="assets/tecnologias/sistemas.svg" width="62" height="74" alt="Sistemas operativos" />
-  <img src="assets/tecnologias/hardware.svg" width="62" height="74" alt="Hardware" />
-  <img src="assets/tecnologias/cisco.svg" width="62" height="74" alt="Cisco Networking" />
-  <img src="assets/tecnologias/packet-tracer.svg" width="62" height="74" alt="Cisco Packet Tracer" />
-  <img src="assets/tecnologias/omarchy.svg" width="62" height="74" alt="Omarchy" />
-</p>
-
-<p align="center">
-  <strong>Asistentes de IA</strong><br />
-  <img src="assets/tecnologias/opencode.svg" width="62" height="74" alt="OpenCode" />
-  <img src="assets/tecnologias/claude.svg" width="62" height="74" alt="Claude AI" />
-  <img src="assets/tecnologias/copilot.svg" width="62" height="74" alt="GitHub Copilot" />
-  <img src="assets/tecnologias/codex.svg" width="62" height="74" alt="Codex" />
-  <img src="assets/tecnologias/chatgpt.svg" width="62" height="74" alt="ChatGPT" />
-</p>
+</details>
 
 ## Contacto
 
