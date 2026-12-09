@@ -22,7 +22,7 @@ jobs:
       - run: python3 scripts/generar-pacman.py
       - name: Publicar si cambió
         run: |
-          git add -- assets/pacman-contribuciones.svg
+          git add -- assets/pacman-contribuciones.svg assets/pacman-[0-9]*.svg
           git diff --cached --quiet && exit 0
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore(profile): actualizar calendario de Pac-Man'
           git push origin HEAD:main

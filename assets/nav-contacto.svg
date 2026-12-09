@@ -1,8 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 65 24" width="65" height="24">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91 38" width="91" height="38" role="img">
+<title>Contacto</title>
 <style>
-text{fill:#484356;font:600 14px Georgia,serif;animation:appear .54s 0.50s ease-out both}
-@keyframes appear{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
-@media(prefers-color-scheme:dark){text{fill:#ddd5e6}}
-@media(prefers-reduced-motion:reduce){text{animation:none}}
+.pill{fill:#f8f7fa;stroke:#a39aaf}
+text{fill:#363044;font:600 14px Georgia,serif}
+.nav{animation:appear 1.45s 1.31s cubic-bezier(.19,.58,.29,1) both}
+@keyframes appear{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-color-scheme:dark){.pill{fill:#231f30;stroke:#665d76}text{fill:#f3eef6}}
+@media(prefers-reduced-motion:reduce){.nav{animation:none}}
 </style>
-<text x="32.5" y="16" text-anchor="middle">Contacto</text></svg>
+<g class="nav"><rect class="pill" x="1" y="1" width="89" height="36" rx="18"/>
+<text x="45.5" y="23" text-anchor="middle">Contacto</text></g></svg>

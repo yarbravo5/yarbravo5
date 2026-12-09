@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="70" viewBox="0 0 84 70" role="img"><title>Sistemas operativos</title>
+<rect x="22" y="2" width="40" height="40" rx="9" fill="#262838"/>
+<g transform="translate(30 10)" fill="none" stroke="#9fd1ff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3 4h18v13H3zM8 21h8m-4-4v4M7 8l2 2-2 2m4 1h5"/></g>
+<style>text{fill:#333246;font:600 10px system-ui,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6e1ee}}</style>
+<text x="42" y="54" text-anchor="middle">Sistemas</text><text x="42" y="65" text-anchor="middle">operativos</text>
+</svg>

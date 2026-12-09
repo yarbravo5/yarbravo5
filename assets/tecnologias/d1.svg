@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="70" viewBox="0 0 84 70" role="img"><title>Cloudflare D1</title>
+<rect x="22" y="2" width="40" height="40" rx="9" fill="#262838"/>
+<g transform="translate(30 10)" fill="none" stroke="#ffc184" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5h18v14H3zM3 12h18M6 8.5h1m-1 7h1m8-7h3m-3 7h3"/></g>
+<style>text{fill:#333246;font:600 10px system-ui,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6e1ee}}</style>
+<text x="42" y="57" text-anchor="middle">Cloudflare D1</text>
+</svg>

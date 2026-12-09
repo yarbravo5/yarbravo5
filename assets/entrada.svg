@@ -6,7 +6,7 @@
 .t{fill:#262532;font:italic 600 24px Georgia,'Times New Roman',serif}
 @media(prefers-color-scheme:dark){.t{fill:#f0edf3}}
 .s{fill:url(#silver);stroke:#798092;stroke-width:.55}
-.a{animation:arrival .86s cubic-bezier(.2,.68,.27,1) both}
+.a{animation:arrival 1.65s cubic-bezier(.2,.68,.27,1) both}
 @keyframes arrival{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.a{animation:none}}
 </style>

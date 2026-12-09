@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="70" viewBox="0 0 84 70" role="img"><title>Omarchy</title>
+<rect x="22" y="2" width="40" height="40" rx="9" fill="#262838"/>
+<g transform="translate(30 10)" fill="none" stroke="#c5afff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3 4h18v16H3zM7 8l4 4-4 4m6 0h4"/></g>
+<style>text{fill:#333246;font:600 10px system-ui,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6e1ee}}</style>
+<text x="42" y="57" text-anchor="middle">Omarchy</text>
+</svg>

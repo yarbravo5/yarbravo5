@@ -2,7 +2,13 @@
   <img src="assets/cabecera-panorama.svg" alt="Yarleidy Bravo · Bogotá, Colombia · 21 años · yarleidybra@gmail.com" width="1080" />
   <br />
   <img src="assets/entrada.svg" alt="Desarrollo web · Datos y BI · Automatización" width="610" />
-  <p><a href="#sobre-mí" title="Sobre mí"><img src="assets/nav-sobre-mi.svg" width="64" height="24" alt="Sobre mí" /></a> <a href="#experiencia" title="Experiencia"><img src="assets/nav-experiencia.svg" width="85" height="24" alt="Experiencia" /></a> <a href="#tecnologías" title="Tecnologías"><img src="assets/nav-tecnologias.svg" width="88" height="24" alt="Tecnologías" /></a> <a href="#proyectos-destacados" title="Proyectos"><img src="assets/nav-proyectos.svg" width="71" height="24" alt="Proyectos" /></a> <a href="#contacto" title="Contacto"><img src="assets/nav-contacto.svg" width="65" height="24" alt="Contacto" /></a></p>
+  <p>
+    <a href="#sobre-mí" title="Sobre mí"><img src="assets/nav-sobre-mi.svg" width="88" height="38" alt="Sobre mí" /></a> &nbsp;
+    <a href="#experiencia" title="Experiencia"><img src="assets/nav-experiencia.svg" width="110" height="38" alt="Experiencia" /></a> &nbsp;
+    <a href="#tecnologías" title="Tecnologías"><img src="assets/nav-tecnologias.svg" width="112" height="38" alt="Tecnologías" /></a> &nbsp;
+    <a href="#proyectos-destacados" title="Proyectos"><img src="assets/nav-proyectos.svg" width="96" height="38" alt="Proyectos" /></a> &nbsp;
+    <a href="#contacto" title="Contacto"><img src="assets/nav-contacto.svg" width="91" height="38" alt="Contacto" /></a>
+  </p>
 </div>
 
 ## Sobre mí
@@ -38,22 +44,53 @@ Busco una oportunidad junior en desarrollo, datos y BI, automatización, QA func
 
 <p><strong>Backend y bases de datos</strong></p>
 <p><img src="https://skillicons.dev/icons?i=python,fastapi,cs,dotnet,postgres,mysql,mongodb,redis&amp;perline=7" alt="Python, FastAPI, C#, ASP.NET Core, PostgreSQL, MySQL, MongoDB y Redis" /></p>
-<p><sub>SQL · Modelamiento, normalización y calidad de datos</sub></p>
+<p>
+  <img src="assets/tecnologias/sql.svg" width="84" height="70" alt="SQL" />
+  <img src="assets/tecnologias/modelamiento.svg" width="84" height="70" alt="Modelamiento de datos" />
+  <img src="assets/tecnologias/normalizacion.svg" width="84" height="70" alt="Normalización" />
+  <img src="assets/tecnologias/calidad.svg" width="84" height="70" alt="Calidad de datos" />
+</p>
 
 <p><strong>Datos, BI y automatización</strong></p>
-<p><sub>BigQuery · Power BI · Google Apps Script · Google Sheets</sub></p>
-<p><sub>Análisis y validación de datos · Reportes</sub></p>
+<p>
+  <img src="assets/tecnologias/bigquery.svg" width="84" height="70" alt="BigQuery" />
+  <img src="assets/tecnologias/powerbi.svg" width="84" height="70" alt="Power BI" />
+  <img src="assets/tecnologias/apps-script.svg" width="84" height="70" alt="Google Apps Script" />
+  <img src="assets/tecnologias/sheets.svg" width="84" height="70" alt="Google Sheets" />
+  <img src="assets/tecnologias/analisis.svg" width="84" height="70" alt="Análisis de datos" />
+  <img src="assets/tecnologias/validacion.svg" width="84" height="70" alt="Validación de datos" />
+  <img src="assets/tecnologias/reportes.svg" width="84" height="70" alt="Reportes" />
+</p>
 
 <p><strong>Cloud, herramientas y control de versiones</strong></p>
 <p><img src="https://skillicons.dev/icons?i=gcp,cloudflare,figma,obsidian,git,github&amp;perline=6" alt="Google Cloud, Cloudflare, Figma, Obsidian, Git y GitHub" /></p>
-<p><sub>Cloud Storage · Cloudflare Pages y D1 · Google Workspace · Microsoft Office · Azure DevOps</sub></p>
+<p>
+  <img src="assets/tecnologias/storage.svg" width="84" height="70" alt="Cloud Storage" />
+  <img src="assets/tecnologias/pages.svg" width="84" height="70" alt="Cloudflare Pages" />
+  <img src="assets/tecnologias/d1.svg" width="84" height="70" alt="Cloudflare D1" />
+  <img src="assets/tecnologias/workspace.svg" width="84" height="70" alt="Google Workspace" />
+  <img src="assets/tecnologias/office.svg" width="84" height="70" alt="Microsoft Office" />
+  <img src="assets/tecnologias/devops.svg" width="84" height="70" alt="Azure DevOps" />
+</p>
 
 <p><strong>Sistemas y redes</strong></p>
 <p><img src="https://skillicons.dev/icons?i=linux,bash,powershell&amp;perline=3" alt="Linux, comandos Bash y comandos PowerShell" /></p>
-<p><sub>Sistemas operativos · Hardware · Cisco Networking y Packet Tracer · Omarchy</sub></p>
+<p>
+  <img src="assets/tecnologias/sistemas.svg" width="84" height="70" alt="Sistemas operativos" />
+  <img src="assets/tecnologias/hardware.svg" width="84" height="70" alt="Hardware" />
+  <img src="assets/tecnologias/cisco.svg" width="84" height="70" alt="Cisco Networking" />
+  <img src="assets/tecnologias/packet-tracer.svg" width="84" height="70" alt="Cisco Packet Tracer" />
+  <img src="assets/tecnologias/omarchy.svg" width="84" height="70" alt="Omarchy" />
+</p>
 
 <p><strong>Asistentes de IA</strong></p>
-<p><sub>OpenCode · Claude AI · GitHub Copilot · Codex · ChatGPT</sub></p>
+<p>
+  <img src="assets/tecnologias/opencode.svg" width="84" height="70" alt="OpenCode" />
+  <img src="assets/tecnologias/claude.svg" width="84" height="70" alt="Claude AI" />
+  <img src="assets/tecnologias/copilot.svg" width="84" height="70" alt="GitHub Copilot" />
+  <img src="assets/tecnologias/codex.svg" width="84" height="70" alt="Codex" />
+  <img src="assets/tecnologias/chatgpt.svg" width="84" height="70" alt="ChatGPT" />
+</p>
 
 </div>
 
@@ -119,7 +156,47 @@ Convertí un casillero de colegio en una forma de recorrer mis proyectos, estudi
 
 ## Pac-Man y mis contribuciones
 
-<p align="center"><img src="assets/pacman-contribuciones.svg" alt="Pac-Man recorre el calendario de mis contribuciones visibles del último año en GitHub" width="920" /></p>
+<p align="center"><img src="assets/pacman-contribuciones.svg" alt="Pac-Man anima las contribuciones visibles en GitHub del año en curso" width="920" /></p>
+
+<details>
+<summary><strong>Ver años anteriores</strong></summary>
+
+<details>
+<summary>2025</summary>
+
+<p align="center"><img src="assets/pacman-2025.svg" alt="Pac-Man anima las contribuciones visibles en GitHub de 2025" width="920" /></p>
+
+</details>
+
+<details>
+<summary>2024</summary>
+
+<p align="center"><img src="assets/pacman-2024.svg" alt="Pac-Man anima las contribuciones visibles en GitHub de 2024" width="920" /></p>
+
+</details>
+
+<details>
+<summary>2023</summary>
+
+<p align="center"><img src="assets/pacman-2023.svg" alt="Pac-Man anima las contribuciones visibles en GitHub de 2023" width="920" /></p>
+
+</details>
+
+<details>
+<summary>2022</summary>
+
+<p align="center"><img src="assets/pacman-2022.svg" alt="Pac-Man anima las contribuciones visibles en GitHub de 2022" width="920" /></p>
+
+</details>
+
+<details>
+<summary>2021</summary>
+
+<p align="center"><img src="assets/pacman-2021.svg" alt="Pac-Man anima las contribuciones visibles en GitHub de 2021" width="920" /></p>
+
+</details>
+
+</details>
 
 ## Formación
 
