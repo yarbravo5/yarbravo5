@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="72" viewBox="0 0 610 72" role="img">
+<title>Desarrollo web · Datos y BI · Automatización</title>
+<defs><linearGradient id="silver" x2="100%" y2="100%"><stop stop-color="#fff"/><stop offset=".48" stop-color="#a0a7b5"/><stop offset="1" stop-color="#ecedf1"/></linearGradient>
+<path id="spark" d="M0-10C1-3 3-1 9 0 3 1 1 3 0 10-1 3-3 1-9 0-3-1-1-3 0-10Z"/></defs>
+<style>
+.t{fill:#262532;font:italic 600 24px Georgia,'Times New Roman',serif}
+@media(prefers-color-scheme:dark){.t{fill:#f0edf3}}
+.s{fill:url(#silver);stroke:#798092;stroke-width:.55}
+.a{animation:arrival .86s cubic-bezier(.2,.68,.27,1) both}
+@keyframes arrival{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.a{animation:none}}
+</style>
+<g class="a">
+<g class="s"><use href="#spark" transform="translate(51 34)"/><use href="#spark" transform="translate(63 21) scale(.45)"/><use href="#spark" transform="translate(559 34)"/><use href="#spark" transform="translate(548 48) scale(.45)"/></g>
+<text class="t" x="305" y="44" text-anchor="middle">Desarrollo web · Datos y BI · Automatización</text>
+</g></svg>

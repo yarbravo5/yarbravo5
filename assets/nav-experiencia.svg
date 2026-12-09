@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 85 24" width="85" height="24">
+<style>
+text{fill:#484356;font:600 14px Georgia,serif;animation:appear .54s 0.23s ease-out both}
+@keyframes appear{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-color-scheme:dark){text{fill:#ddd5e6}}
+@media(prefers-reduced-motion:reduce){text{animation:none}}
+</style>
+<text x="42.5" y="16" text-anchor="middle">Experiencia</text></svg>

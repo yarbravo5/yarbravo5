@@ -1,20 +1,17 @@
 <div align="center">
   <img src="assets/cabecera-panorama.svg" alt="Yarleidy Bravo · Bogotá, Colombia · 21 años · yarleidybra@gmail.com" width="1080" />
-  <p><strong>Desarrollo web · Datos y BI · Automatización</strong></p>
-  <sub><a href="#sobre-mí">Sobre mí</a> · <a href="#experiencia">Experiencia</a> · <a href="#tecnologías-que-uso">Tecnologías</a> · <a href="#proyectos-destacados">Proyectos</a> · <a href="#contacto">Contacto</a></sub>
+  <br />
+  <img src="assets/entrada.svg" alt="Desarrollo web · Datos y BI · Automatización" width="610" />
+  <p><a href="#sobre-mí" title="Sobre mí"><img src="assets/nav-sobre-mi.svg" width="64" height="24" alt="Sobre mí" /></a> <a href="#experiencia" title="Experiencia"><img src="assets/nav-experiencia.svg" width="85" height="24" alt="Experiencia" /></a> <a href="#tecnologías" title="Tecnologías"><img src="assets/nav-tecnologias.svg" width="88" height="24" alt="Tecnologías" /></a> <a href="#proyectos-destacados" title="Proyectos"><img src="assets/nav-proyectos.svg" width="71" height="24" alt="Proyectos" /></a> <a href="#contacto" title="Contacto"><img src="assets/nav-contacto.svg" width="65" height="24" alt="Contacto" /></a></p>
 </div>
 
 ## Sobre mí
 
-Estoy terminando Ingeniería de Sistemas en la Institución Universitaria de Colombia. Me gusta empezar por entender cómo trabaja la persona que va a usar una herramienta. Luego puedo ponerme igual de juiciosa con una pantalla que cuesta entender o con una consulta que no está devolviendo el dato correcto.
+Estoy terminando Ingeniería de Sistemas y me gusta entender cómo trabaja un equipo antes de proponerle una herramienta. Esa forma de trabajar me ha llevado del desarrollo web al análisis de datos y la automatización, con algo en común: hacer más fácil una tarea que antes tomaba tiempo o daba pie a errores.
 
-Aprendo rápido y me gusta trabajar en equipo. Cuando algo no funciona, reviso dónde empezó el problema y explico lo que encontré antes de hacer el cambio. También me interesan las oportunidades en QA funcional y soporte de aplicaciones.
+En Colsanitas trabajé en aplicaciones internas, validé datos en BigQuery y actualicé reportes de Power BI. En GSE ajusté interfaces, corregí errores y trabajé con bases de datos, Git y entornos Linux. Disfruto tanto encontrar por qué una consulta trae un dato incorrecto como mejorar una pantalla que cuesta usar.
 
-## Contacto
-
-- **LinkedIn:** [Yarleidy Bravo](https://www.linkedin.com/in/yarleidy-bravo-29712829a)
-- **Portafolio:** [Abrir mi portafolio](https://portafolio-yarleidy-bravo.pages.dev/)
-- **Email profesional:** `yarleidybra@gmail.com`
+Busco una oportunidad junior en desarrollo, datos y BI, automatización, QA funcional o soporte de aplicaciones. Aprendo rápido y, cuando algo falla, me gusta poder explicar qué encontré y cómo comprobé que el cambio funcionó.
 
 ## Experiencia
 
@@ -32,53 +29,44 @@ Aprendo rápido y me gusta trabajar en equipo. Cuando algo no funciona, reviso d
 - Consulté datos en PostgreSQL, MySQL y MongoDB. Trabajé con ramas en Git y Azure DevOps y monté entornos Linux para desarrollo.
 - Usé OpenCode y Claude AI para explorar soluciones y revisar errores. Comprobaba el resultado y lo adaptaba antes de integrar cambios.
 
-## Tecnologías que uso
+## Tecnologías
 
 <div align="center">
 
 <p><strong>Desarrollo web y móvil</strong></p>
-<p><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,java,cpp,flutter&amp;perline=9" alt="HTML5, CSS3, JavaScript, TypeScript, React, Angular, Java, C++ y Flutter" /></p>
+<p><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,vite,java,cpp,flutter&amp;perline=7" alt="HTML5, CSS3, JavaScript, TypeScript, React, Angular, Vite, Java, C++ y Flutter" /></p>
 
 <p><strong>Backend y bases de datos</strong></p>
-<p><img src="https://skillicons.dev/icons?i=python,fastapi,cs,dotnet,postgres,mysql,mongodb,redis&amp;perline=8" alt="Python, FastAPI, C#, ASP.NET Core, PostgreSQL, MySQL, MongoDB y Redis" /></p>
+<p><img src="https://skillicons.dev/icons?i=python,fastapi,cs,dotnet,postgres,mysql,mongodb,redis&amp;perline=7" alt="Python, FastAPI, C#, ASP.NET Core, PostgreSQL, MySQL, MongoDB y Redis" /></p>
 <p><sub>SQL · Modelamiento, normalización y calidad de datos</sub></p>
 
 <p><strong>Datos, BI y automatización</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&amp;logo=googlebigquery&amp;logoColor=white" alt="BigQuery" />
-  <img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=flat-square&amp;logo=googleappsscript&amp;logoColor=white" alt="Google Apps Script" />
-  <img src="https://img.shields.io/badge/Google%20Sheets-188038?style=flat-square&amp;logo=googlesheets&amp;logoColor=white" alt="Google Sheets" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&amp;logo=powerbi&amp;logoColor=black" alt="Power BI" />
-</p>
+<p><sub>BigQuery · Power BI · Google Apps Script · Google Sheets</sub></p>
 <p><sub>Análisis y validación de datos · Reportes</sub></p>
 
 <p><strong>Cloud, herramientas y control de versiones</strong></p>
 <p><img src="https://skillicons.dev/icons?i=gcp,cloudflare,figma,obsidian,git,github&amp;perline=6" alt="Google Cloud, Cloudflare, Figma, Obsidian, Git y GitHub" /></p>
-<p>
-  <img src="https://img.shields.io/badge/Cloud%20Storage-2563BC?style=flat-square&amp;logo=googlecloudstorage&amp;logoColor=white" alt="Google Cloud Storage" />
-  <img src="https://img.shields.io/badge/Google%20Workspace-1A73E8?style=flat-square&amp;logo=google&amp;logoColor=white" alt="Google Workspace" />
-  <img src="https://img.shields.io/badge/Microsoft%20Office-B84620?style=flat-square" alt="Microsoft Office" />
-  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&amp;logo=azuredevops&amp;logoColor=white" alt="Azure DevOps" />
-</p>
-<p><sub>Cloudflare Pages y D1</sub></p>
+<p><sub>Cloud Storage · Cloudflare Pages y D1 · Google Workspace · Microsoft Office · Azure DevOps</sub></p>
 
 <p><strong>Sistemas y redes</strong></p>
 <p><img src="https://skillicons.dev/icons?i=linux,bash,powershell&amp;perline=3" alt="Linux, comandos Bash y comandos PowerShell" /></p>
-<p>
-  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-117594?style=flat-square&amp;logo=cisco&amp;logoColor=white" alt="Cisco Packet Tracer" />
-  <img src="https://img.shields.io/badge/Omarchy-393B48?style=flat-square&amp;logo=archlinux&amp;logoColor=white" alt="Omarchy" />
-</p>
-<p><sub>Sistemas operativos · Hardware de computadores · Cisco Networking</sub></p>
+<p><sub>Sistemas operativos · Hardware · Cisco Networking y Packet Tracer · Omarchy</sub></p>
 
 <p><strong>Asistentes de IA</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/OpenCode-312A31?style=flat-square" alt="OpenCode" />
-  <img src="https://img.shields.io/badge/Claude%20AI-AD582C?style=flat-square&amp;logo=claude&amp;logoColor=white" alt="Claude AI" />
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-563A93?style=flat-square&amp;logo=githubcopilot&amp;logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Codex-30323A?style=flat-square" alt="Codex" />
-  <img src="https://img.shields.io/badge/ChatGPT-0F6457?style=flat-square" alt="ChatGPT" />
-</p>
+<p><sub>OpenCode · Claude AI · GitHub Copilot · Codex · ChatGPT</sub></p>
 
+</div>
+
+## Contacto
+
+<div align="center">
+  <p>
+    <a href="https://www.linkedin.com/in/yarleidy-bravo-29712829a" title="LinkedIn de Yarleidy Bravo"><img src="https://skillicons.dev/icons?i=linkedin" width="46" height="46" alt="LinkedIn" /></a>&nbsp;&nbsp;
+    <a href="https://portafolio-yarleidy-bravo.pages.dev/" title="Abrir mi portafolio"><img src="assets/icono-portafolio.svg" width="46" height="46" alt="Portafolio" /></a>&nbsp;&nbsp;
+    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=yarleidybra%40gmail.com" title="Escríbeme por Gmail"><img src="https://skillicons.dev/icons?i=gmail" width="46" height="46" alt="Escríbeme por Gmail" /></a>
+  </p>
+  <sub>LinkedIn · Portafolio · Gmail</sub><br />
+  <sub><code>yarleidybra@gmail.com</code></sub>
 </div>
 
 ## Proyectos destacados
@@ -129,6 +117,10 @@ Convertí un casillero de colegio en una forma de recorrer mis proyectos, estudi
 
 </details>
 
+## Pac-Man y mis contribuciones
+
+<p align="center"><img src="assets/pacman-contribuciones.svg" alt="Pac-Man recorre el calendario de mis contribuciones visibles del último año en GitHub" width="920" /></p>
+
 ## Formación
 
 **Ingeniería de Sistemas** · Institución Universitaria de Colombia · 2023–actualidad<br/>
@@ -142,4 +134,3 @@ Convertí un casillero de colegio en una forma de recorrer mis proyectos, estudi
 - **2024:** Dispositivos de Red y Configuración Cisco, Hardware de Computadora, Sistemas Operativos, Programming Essentials in C++ (CPA).
 
 </details>
-

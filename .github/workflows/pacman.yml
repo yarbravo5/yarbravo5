@@ -1,0 +1,25 @@
+name: Actualizar Pac-Man
+on:
+  schedule:
+    - cron: '23 13 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: perfil-calendario-pacman
+  cancel-in-progress: false
+jobs:
+  svg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - run: python3 scripts/generar-pacman.py
+      - name: Publicar si cambió
+        run: |
+          git add -- assets/pacman-contribuciones.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore(profile): actualizar calendario de Pac-Man'
+          git push origin HEAD:main
