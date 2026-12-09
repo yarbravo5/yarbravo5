@@ -37,7 +37,7 @@ Busco una oportunidad junior en desarrollo, datos y BI, automatización, QA func
 
 ## Tecnologías
 
-<p align="left">
+<p align="center">
   <img src="assets/cuadricula/html.svg" width="48" height="48" alt="HTML5" title="HTML5" /> &nbsp;
   <img src="assets/cuadricula/css.svg" width="48" height="48" alt="CSS3" title="CSS3" /> &nbsp;
   <img src="assets/cuadricula/js.svg" width="48" height="48" alt="JavaScript" title="JavaScript" /> &nbsp;
