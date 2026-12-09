@@ -223,3 +223,5 @@ Convertí un casillero de colegio en una forma de recorrer mis proyectos, estudi
 - **2024:** Dispositivos de Red y Configuración Cisco, Hardware de Computadora, Sistemas Operativos, Programming Essentials in C++ (CPA).
 
 </details>
+
+<p align="center"><img src="assets/cierre-vidrio.svg" alt="" width="1080" /></p>
