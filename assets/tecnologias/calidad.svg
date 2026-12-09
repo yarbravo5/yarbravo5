@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="84" height="70" viewBox="0 0 84 70" role="img"><title>Calidad de datos</title>
-<rect x="22" y="2" width="40" height="40" rx="9" fill="#262838"/>
-<g transform="translate(30 10)" fill="none" stroke="#ffd277" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2l8 3v6c0 5-4 9-8 11-4-2-8-6-8-11V5zM8 12l3 3 5-6"/></g>
-<style>text{fill:#333246;font:600 10px system-ui,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6e1ee}}</style>
-<text x="42" y="54" text-anchor="middle">Calidad</text><text x="42" y="65" text-anchor="middle">de datos</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="70" viewBox="0 0 68 70" role="img"><title>Calidad de datos</title>
+<rect x="14" y="6" width="40" height="40" rx="9" fill="#262838"/>
+<g transform="translate(22 14)" fill="none" stroke="#ffd277" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2l8 3v6c0 5-4 9-8 11-4-2-8-6-8-11V5zM8 12l3 3 5-6"/></g>
+
+<style>text{fill:#333246;font:600 9.5px system-ui,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6e1ee}}</style>
+<text x="34" y="55" text-anchor="middle">Calidad</text><text x="34" y="66" text-anchor="middle">de datos</text>
 </svg>

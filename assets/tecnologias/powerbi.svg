@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="84" height="70" viewBox="0 0 84 70" role="img"><title>Power BI</title>
-<rect x="22" y="2" width="40" height="40" rx="9" fill="#262838"/>
-<g transform="translate(30 10)" fill="none" stroke="#ffd85f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M4 20v-6h3v6zM11 20V9h3v11zM18 20V4h3v16z"/></g>
-<style>text{fill:#333246;font:600 10px system-ui,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6e1ee}}</style>
-<text x="42" y="57" text-anchor="middle">Power BI</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="70" viewBox="0 0 68 70" role="img"><title>Power BI</title>
+<rect x="14" y="6" width="40" height="40" rx="9" fill="#262838"/>
+<g transform="translate(22 14)" fill="none" stroke="#ffd85f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M4 20v-6h3v6zM11 20V9h3v11zM18 20V4h3v16z"/></g>
+
+<style>text{fill:#333246;font:600 9.5px system-ui,sans-serif}@media(prefers-color-scheme:dark){text{fill:#e6e1ee}}</style>
+<text x="34" y="60" text-anchor="middle">Power BI</text>
 </svg>
