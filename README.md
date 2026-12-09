@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="assets/bogota-cuaderno.svg" alt="Cuaderno de campo de Yarleidy Bravo. Ilustración original de Bogotá al anochecer, con un portátil, un cuaderno y el casillero rojo del portafolio." width="1080" />
-  <h1>Hola, soy Yarleidy Bravo</h1>
+  <img src="assets/cabecera-cartel.svg" alt="Yarleidy Bravo · Bogotá, Colombia · yarleidybra@gmail.com" width="1080" />
   <p><strong>Desarrollo web · Datos y BI · Automatización</strong></p>
   <p><a href="https://portafolio-yarleidy-bravo.pages.dev/">Portafolio</a> · <a href="https://www.linkedin.com/in/yarleidy-bravo-29712829a">LinkedIn</a> · <a href="mailto:yarleidybra@gmail.com">Correo</a></p>
   <sub><a href="#sobre-mí">Sobre mí</a> · <a href="#experiencia">Experiencia</a> · <a href="#tecnologías-que-uso">Tecnologías</a> · <a href="#proyectos-destacados">Proyectos</a></sub>
@@ -30,15 +29,52 @@ Aprendo rápido y me gusta trabajar en equipo. Cuando algo no funciona, reviso d
 
 ## Tecnologías que uso
 
-| Área | Herramientas y conocimientos |
-| :--- | :--- |
-| **⌨️ Desarrollo** | JavaScript, TypeScript, HTML5, CSS3, React, Angular, Java, C++, C#, Python, Flutter, FastAPI, ASP.NET Core, Google Apps Script |
-| **🗃️ Datos** | SQL, MySQL, PostgreSQL, MongoDB, Redis, BigQuery, modelamiento, normalización y calidad de datos |
-| **📊 Analítica y BI** | Power BI, análisis y validación de datos, reportes |
-| **☁️ Cloud y herramientas** | Google Cloud, Cloud Storage, Cloudflare Pages y D1, Google Sheets, Google Workspace, Microsoft Office, Figma, Obsidian |
-| **🔀 Control de versiones** | Git, GitHub, Azure DevOps |
-| **🤖 Asistentes de IA** | OpenCode, Claude AI, GitHub Copilot, Codex, ChatGPT |
-| **🛠️ Sistemas y redes** | Linux, Omarchy, comandos de Bash y PowerShell, sistemas operativos, hardware de computadores, Cisco Networking y Cisco Packet Tracer |
+<div align="center">
+
+<p><strong>Desarrollo web y móvil</strong></p>
+<p><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,java,cpp,flutter&amp;perline=9" alt="HTML5, CSS3, JavaScript, TypeScript, React, Angular, Java, C++ y Flutter" /></p>
+
+<p><strong>Backend y bases de datos</strong></p>
+<p><img src="https://skillicons.dev/icons?i=python,fastapi,cs,dotnet,postgres,mysql,mongodb,redis&amp;perline=8" alt="Python, FastAPI, C#, ASP.NET Core, PostgreSQL, MySQL, MongoDB y Redis" /></p>
+<p><sub>SQL · Modelamiento, normalización y calidad de datos</sub></p>
+
+<p><strong>Datos, BI y automatización</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&amp;logo=googlebigquery&amp;logoColor=white" alt="BigQuery" />
+  <img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=flat-square&amp;logo=googleappsscript&amp;logoColor=white" alt="Google Apps Script" />
+  <img src="https://img.shields.io/badge/Google%20Sheets-188038?style=flat-square&amp;logo=googlesheets&amp;logoColor=white" alt="Google Sheets" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&amp;logo=powerbi&amp;logoColor=black" alt="Power BI" />
+</p>
+<p><sub>Análisis y validación de datos · Reportes</sub></p>
+
+<p><strong>Cloud, herramientas y control de versiones</strong></p>
+<p><img src="https://skillicons.dev/icons?i=gcp,cloudflare,figma,obsidian,git,github&amp;perline=6" alt="Google Cloud, Cloudflare, Figma, Obsidian, Git y GitHub" /></p>
+<p>
+  <img src="https://img.shields.io/badge/Cloud%20Storage-2563BC?style=flat-square&amp;logo=googlecloudstorage&amp;logoColor=white" alt="Google Cloud Storage" />
+  <img src="https://img.shields.io/badge/Google%20Workspace-1A73E8?style=flat-square&amp;logo=google&amp;logoColor=white" alt="Google Workspace" />
+  <img src="https://img.shields.io/badge/Microsoft%20Office-B84620?style=flat-square" alt="Microsoft Office" />
+  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&amp;logo=azuredevops&amp;logoColor=white" alt="Azure DevOps" />
+</p>
+<p><sub>Cloudflare Pages y D1</sub></p>
+
+<p><strong>Sistemas y redes</strong></p>
+<p><img src="https://skillicons.dev/icons?i=linux,bash,powershell&amp;perline=3" alt="Linux, comandos Bash y comandos PowerShell" /></p>
+<p>
+  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-117594?style=flat-square&amp;logo=cisco&amp;logoColor=white" alt="Cisco Packet Tracer" />
+  <img src="https://img.shields.io/badge/Omarchy-393B48?style=flat-square&amp;logo=archlinux&amp;logoColor=white" alt="Omarchy" />
+</p>
+<p><sub>Sistemas operativos · Hardware de computadores · Cisco Networking</sub></p>
+
+<p><strong>Asistentes de IA</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/OpenCode-312A31?style=flat-square" alt="OpenCode" />
+  <img src="https://img.shields.io/badge/Claude%20AI-AD582C?style=flat-square&amp;logo=claude&amp;logoColor=white" alt="Claude AI" />
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-563A93?style=flat-square&amp;logo=githubcopilot&amp;logoColor=white" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Codex-30323A?style=flat-square" alt="Codex" />
+  <img src="https://img.shields.io/badge/ChatGPT-0F6457?style=flat-square" alt="ChatGPT" />
+</p>
+
+</div>
 
 ## Proyectos destacados
 

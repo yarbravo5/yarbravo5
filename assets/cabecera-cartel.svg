@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 320" role="img" aria-labelledby="title desc">
+  <title id="title">Yarleidy Bravo</title>
+  <desc id="desc">Bogotá, Colombia · yarleidybra@gmail.com. Cartel tipográfico en papel rasgado, tinta negra y acentos rojos.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f2e9d6"/><stop offset=".56" stop-color="#e8dcc4"/><stop offset="1" stop-color="#cfc1a5"/>
+    </linearGradient>
+    <pattern id="dots" width="5.5" height="5.5" patternUnits="userSpaceOnUse">
+      <circle cx="1.1" cy="1.3" r=".66" fill="#17130f" opacity=".24"/>
+      <circle cx="4.6" cy="3.4" r=".32" fill="#17130f" opacity=".25"/>
+    </pattern>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".53" numOctaves="3" seed="8" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <path id="flyer" d="M36 68 60 65 107 67 132 62 179 63 209 61 244 64 295 60 346 61 388 57 434 60 484 56 525 57 572 54 616 56 650 53 696 53 724 50 767 51 798 47 834 48 870 46 906 48 939 43 973 46 1011 41 1037 43 1034 75 1039 102 1037 129 1041 161 1036 192 1041 222 1035 254 1028 264 1002 261 988 268 972 261 951 263 930 271 898 267 869 273 842 269 817 274 795 272 768 278 739 276 718 281 688 277 667 282 647 281 619 286 591 285 560 290 534 287 508 294 487 289 465 294 433 293 404 298 376 296 348 300 322 295 292 301 272 299 242 302 212 300 185 304 160 301 128 307 104 303 76 309 49 306 43 276 47 243 41 218 43 193 38 162 41 137 36 111Z"/>
+    <clipPath id="clip"><use href="#flyer"/></clipPath>
+  </defs>
+  <path fill="#1e1b1b" d="M0 0h1080v320H0z"/>
+  <path fill="#832335" d="M0 24 726 0h354v86L0 174z"/>
+  <path fill="#ad2940" d="M0 43 978 0h102v12L0 76z"/>
+  <path d="M858 13l222-8v20l-215-1zM0 291l212-16-20 34L0 317z" fill="#c64353"/>
+  <path d="M930 25l105-4m-57 18 88-6M10 313l131-8" stroke="#e87b71" stroke-opacity=".6"/>
+  <path fill="url(#dots)" opacity=".62" d="M0 0h1080v320H0z"/>
+  <use href="#flyer" fill="#100d0d" transform="translate(0 5)" opacity=".75"/>
+  <use href="#flyer" fill="url(#paper)"/>
+  <g clip-path="url(#clip)">
+    <path fill="#fff8ed" opacity=".22" d="M36 66h1004v11H36z"/>
+    <path fill="url(#dots)" opacity=".23" d="M39 80h1011v243H39z"/>
+    <path fill="#251414" filter="url(#grain)" opacity=".10" d="M25 24h1045v296H25z"/>
+    <path d="M1003 69 1010 258M104 89 97 250" stroke="#473e35" stroke-opacity=".30" stroke-dasharray="1 4"/>
+    <g transform="rotate(-1.4 540 169)">
+      <text x="132" y="120" fill="#851f34" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" letter-spacing="3">BOGOTÁ, COLOMBIA</text>
+      <text x="135" y="205" fill="#b23e46" opacity=".75" font-family="DejaVu Sans, sans-serif" font-weight="900" font-size="83" letter-spacing="-3">YARLEIDY BRAVO</text>
+      <text x="132" y="202" fill="#201719" font-family="DejaVu Sans, sans-serif" font-weight="900" font-size="83" letter-spacing="-3">YARLEIDY BRAVO</text>
+      <path d="M135 223l473-6 201 1-180 4-484 9-13 1z" fill="#8f2337"/>
+      <path d="M146 234l238-6 117 1-363 7z" fill="#8f2337" opacity=".62"/>
+      <text x="135" y="270" fill="#2e2222" font-family="DejaVu Sans Mono,monospace" font-size="25" font-weight="700" letter-spacing=".6">yarleidybra@gmail.com</text>
+    </g>
+  </g>
+  <path fill="#b7344a" fill-opacity=".65" d="m910 64 85-35 12 25-89 36-4-9-4-4 1-5z"/>
+</svg>
