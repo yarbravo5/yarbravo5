@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/cabecera.svg" alt="Yarleidy Bravo · Desarrollo web, datos y automatización · Bogotá, Colombia" width="900" />
+<img src="assets/cabecera-casillero.svg" alt="Yarleidy Bravo · Desarrollo web, datos y automatización · Bogotá, Colombia. Ilustración del casillero rojo de su portafolio" width="900" />
 
 **[Abrir mi portafolio ↗](https://portafolio-yarleidy-bravo.pages.dev/)** · [LinkedIn ↗](https://www.linkedin.com/in/yarleidy-bravo-29712829a)
 
-<sub>[Sobre mí](#sobre-mí) · [Proyectos](#proyectos-destacados) · [Tecnologías](#tecnologías-y-herramientas) · [Experiencia](#experiencia) · [Formación](#formación)</sub>
+<sub>[Sobre mí](#sobre-mí) · [Proyectos](#proyectos-destacados) · [Mi trabajo por dentro](#mi-trabajo-por-dentro) · [Tecnologías](#tecnologías-y-herramientas) · [Experiencia](#experiencia) · [Formación](#formación)</sub>
 
 </div>
 
@@ -33,6 +33,48 @@ Construí una línea de tiempo para explorar los aportes de mujeres a la ciencia
 `HTML` · `CSS` · `JavaScript`
 
 [Ver código](https://github.com/yarbravo5/avances-con-memoria) · [Abrir la revista ↗](https://yarbravo5.github.io/avances-con-memoria/)
+
+## Mi trabajo, por dentro
+
+Abre una pestaña para ver una decisión de cada proyecto y de dónde salió. El calendario de GitHub lleva la cuenta de mis contribuciones; aquí quería dejar lo que no se ve contando cuadritos.
+
+<details>
+<summary><strong>01 · El casillero | Portafolio</strong></summary>
+
+Quería que se pudiera recorrer como un casillero de colegio, pero sin pedirle a todo el mundo hacer el recorrido completo. Por eso hice una vista rápida para encontrar la experiencia, los proyectos y la hoja de vida sin abrir cada objeto.
+
+[Abrir el casillero](https://portafolio-yarleidy-bravo.pages.dev/) · [Ver cambios del proyecto en GitHub](https://github.com/yarbravo5/portafolio-yarleidy-bravo/commits/main/)
+
+</details>
+
+<details>
+<summary><strong>02 · En la carretera | Mi moto al día</strong></summary>
+
+Me toca buscar en varios sitios para saber qué necesita mi Yamaha FZ 150. Hice una web para consultar modelos, manuales y repuestos y, aparte, llevar el kilometraje, los servicios y las fechas del SOAT y la tecnomecánica. Lo del garaje se guarda en el navegador, así que no hace falta crear una cuenta.
+
+[Explorar Mi moto al día](https://mi-moto-al-dia.pages.dev/)
+
+</details>
+
+<details>
+<summary><strong>03 · En la hemeroteca | Avances con memoria</strong></summary>
+
+Organicé la revista por disciplinas para que puedas seguir un tema de principio a fin. Cada historia trae sus fuentes, así que puedes seguir leyendo sobre la persona que te llamó la atención.
+
+[Leer la revista](https://yarbravo5.github.io/avances-con-memoria/) · [Ver cambios del proyecto en GitHub](https://github.com/yarbravo5/avances-con-memoria/commits/main/)
+
+</details>
+
+<details>
+<summary><strong>04 · En el mapa | GPS Control</strong></summary>
+
+En este proyecto la misma aplicación tenía que servir para distintos usuarios. Separé lo que cada rol puede ver para que el mapa y sus recorridos mostraran solo lo que le corresponde consultar.
+
+[Abrir GPS Control](https://gps-control-mu.vercel.app/) · [Ver código en GitHub](https://github.com/yarbravo5/gps-control)
+
+</details>
+
+[Ver mi actividad en GitHub ↓](https://github.com/yarbravo5#year-list)
 
 ## Tecnologías y herramientas
 

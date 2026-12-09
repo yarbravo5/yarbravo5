@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 278" role="img" aria-labelledby="title desc">
+  <title id="title">Yarleidy Bravo</title>
+  <desc id="desc">Una ficha de cuaderno junto al casillero rojo del portafolio de Yarleidy Bravo.</desc>
+  <defs>
+    <pattern id="lines" width="10" height="28" patternUnits="userSpaceOnUse" patternTransform="translate(0 20)">
+      <path d="M0 27.5h10" stroke="#d8d0bf" opacity=".65"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="278" rx="14" fill="#efeadc"/>
+  <rect x="12" y="12" width="876" height="254" rx="8" fill="#f7f2e6"/>
+  <rect x="12" y="12" width="876" height="254" rx="8" fill="url(#lines)"/>
+  <path d="M59 12v254" stroke="#d99591" opacity=".75"/>
+  <path d="M65 12v254" stroke="#e1aca1" opacity=".65"/>
+  <path d="M36 54v170" stroke="#ddd3bf"/>
+  <g fill="#ded7c6" stroke="#c6bcab">
+    <circle cx="35" cy="61" r="5"/><circle cx="35" cy="139" r="5"/><circle cx="35" cy="217" r="5"/>
+  </g>
+  <text x="90" y="60" fill="#7e302c" font-family="monospace" font-size="19" font-weight="bold" letter-spacing="2">APUNTES DE SISTEMAS</text>
+  <text x="88" y="140" fill="#26241f" font-family="Georgia,serif" font-size="69" font-weight="bold" letter-spacing="-1">Yarleidy Bravo</text>
+  <path d="M90 154c131-5 270-2 431-6m-425 11 180 1" stroke="#982e2b" fill="none" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="90" y="203" fill="#3f3931" font-family="sans-serif" font-size="26">Desarrollo, datos y automatización</text>
+  <text x="90" y="238" fill="#6b473e" font-family="monospace" font-size="18">Bogotá, Colombia</text>
+  <g transform="translate(664 21)">
+    <path d="M-24 231h202" fill="none" stroke="#ad9f88" stroke-width="2"/>
+    <path d="M20 13 47 3h129v229H20z" fill="#592d2b"/>
+    <path d="M20 13h132v219H20z" fill="#942d30" stroke="#542b29" stroke-width="2"/>
+    <path d="M152 13 176 3v229h-24z" fill="#6e2627" stroke="#542b29" stroke-width="2"/>
+    <rect x="28" y="21" width="115" height="204" rx="3" fill="#a63839" stroke="#6e2627" stroke-width="2"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M47 39h72m-72 8h72m-72 8h72m-72 8h72M47 192h72m-72 8h72m-72 8h72" stroke="#562726" stroke-width="3"/>
+      <path d="M47 41h72m-72 8h72m-72 8h72m-72 8h72M47 194h72m-72 8h72m-72 8h72" stroke="#c06153" stroke-width="1"/>
+    </g>
+    <rect x="68" y="74" width="34" height="18" rx="2" fill="#efdfbd" stroke="#663c34"/>
+    <text x="85" y="87" fill="#382d29" text-anchor="middle" font-family="monospace" font-size="11" font-weight="bold">YAR</text>
+    <rect x="42" y="108" width="11" height="31" rx="3" fill="#d0bc95" stroke="#623d32"/>
+    <path d="M47.5 118v10" stroke="#563f32" stroke-width="3" stroke-linecap="round"/>
+    <g transform="rotate(-8 105 130)">
+      <rect x="84" y="119" width="42" height="25" rx="3" fill="#f6e8c9" />
+      <path d="M88 123h34v9H88z" fill="#deb13a"/><path d="M88 132h34v4H88z" fill="#375183"/><path d="M88 136h34v4H88z" fill="#9a2d30"/>
+    </g>
+    <path d="m101 161 4 9 10 1-7 6 2 10-9-5-9 5 2-10-7-6 10-1z" fill="#e3d8c5" stroke="#6b3533" stroke-width="2"/>
+  </g>
+</svg>
