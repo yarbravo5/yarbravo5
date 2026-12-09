@@ -1,8 +1,7 @@
 <div align="center">
   <img src="assets/cabecera-vidrio.svg" alt="Yarleidy Bravo · Bogotá, Colombia · 21 años · yarleidybra@gmail.com" width="1080" />
   <p><strong>Desarrollo web · Datos y BI · Automatización</strong></p>
-  <p><a href="https://portafolio-yarleidy-bravo.pages.dev/">Portafolio</a> · <a href="https://www.linkedin.com/in/yarleidy-bravo-29712829a">LinkedIn</a> · <a href="mailto:yarleidybra@gmail.com">Correo</a></p>
-  <sub><a href="#sobre-mí">Sobre mí</a> · <a href="#experiencia">Experiencia</a> · <a href="#tecnologías-que-uso">Tecnologías</a> · <a href="#proyectos-destacados">Proyectos</a></sub>
+  <sub><a href="#sobre-mí">Sobre mí</a> · <a href="#experiencia">Experiencia</a> · <a href="#tecnologías-que-uso">Tecnologías</a> · <a href="#proyectos-destacados">Proyectos</a> · <a href="#contacto">Contacto</a></sub>
 </div>
 
 ## Sobre mí
@@ -10,6 +9,12 @@
 Estoy terminando Ingeniería de Sistemas en la Institución Universitaria de Colombia. Me gusta empezar por entender cómo trabaja la persona que va a usar una herramienta. Luego puedo ponerme igual de juiciosa con una pantalla que cuesta entender o con una consulta que no está devolviendo el dato correcto.
 
 Aprendo rápido y me gusta trabajar en equipo. Cuando algo no funciona, reviso dónde empezó el problema y explico lo que encontré antes de hacer el cambio. También me interesan las oportunidades en QA funcional y soporte de aplicaciones.
+
+## Contacto
+
+- **LinkedIn:** [Yarleidy Bravo](https://www.linkedin.com/in/yarleidy-bravo-29712829a)
+- **Portafolio:** [Abrir mi portafolio](https://portafolio-yarleidy-bravo.pages.dev/)
+- **Email profesional:** `yarleidybra@gmail.com`
 
 ## Experiencia
 
@@ -138,4 +143,3 @@ Convertí un casillero de colegio en una forma de recorrer mis proyectos, estudi
 
 </details>
 
-[Ver mi actividad en GitHub ↓](https://github.com/yarbravo5#year-list)
