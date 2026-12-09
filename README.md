@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/cabecera-cartel.svg" alt="Yarleidy Bravo · Bogotá, Colombia · yarleidybra@gmail.com" width="1080" />
+  <img src="assets/cabecera-vidrio.svg" alt="Yarleidy Bravo · Bogotá, Colombia · 21 años · yarleidybra@gmail.com" width="1080" />
   <p><strong>Desarrollo web · Datos y BI · Automatización</strong></p>
   <p><a href="https://portafolio-yarleidy-bravo.pages.dev/">Portafolio</a> · <a href="https://www.linkedin.com/in/yarleidy-bravo-29712829a">LinkedIn</a> · <a href="mailto:yarleidybra@gmail.com">Correo</a></p>
   <sub><a href="#sobre-mí">Sobre mí</a> · <a href="#experiencia">Experiencia</a> · <a href="#tecnologías-que-uso">Tecnologías</a> · <a href="#proyectos-destacados">Proyectos</a></sub>
